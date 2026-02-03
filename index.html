@@ -1,0 +1,394 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portfólio | Ryan Nunes da Silva</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+  <div class="bg"></div>
+
+  <header class="header">
+    <a class="logo" href="#home">Ryan<span>.</span></a>
+
+    <div class="top-info" aria-live="polite">
+      <span class="top-kicker" id="topKicker">Início</span>
+      <span class="top-title" id="topTitle">Ryan — Portfólio</span>
+      <span class="top-sub" id="topSub">Scroll snap: role para avançar seção por seção.</span>
+    </div>
+
+    <button class="icon-btn" id="menuBtn" aria-label="Abrir menu" aria-expanded="false">
+      <span class="burger"></span>
+    </button>
+
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Início</a>
+      <a href="#about" class="nav-link">Sobre</a>
+      <a href="#skills" class="nav-link">Skills</a>
+      <a href="#creatives" class="nav-link">Criativos</a>
+      <a href="#projects" class="nav-link">Projetos</a>
+      <a href="#end" class="nav-link">Fim</a>
+      <button class="pill" id="themeBtn" type="button" aria-label="Alternar tema">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- HOME -->
+    <section id="home" class="section hero"
+      data-kicker="Início"
+      data-title="Ryan Nunes da Silva"
+      data-sub="Ciência da Computação • Dev em evolução • Criativo (Design & Vídeo)"
+    >
+      <div class="container hero-grid">
+        <div class="hero-left">
+          <p class="badge"><span class="dot"></span> Disponível para freelas</p>
+
+          <h1>
+            Olá, eu sou <span class="accent">Ryan</span><br/>
+            <span class="muted">e eu construo</span>
+            <span class="typing" id="typing"></span>
+          </h1>
+
+          <p class="lead">
+            Estudante de Ciência da Computação e <b>Criativo</b>.
+            Misturo <b>código</b>, <b>design</b> e <b>edição</b> para criar experiências completas.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn primary" href="#projects">Ver projetos</a>
+            <a class="btn ghost" href="#creatives">Ver criativos</a>
+          </div>
+
+          <!-- Contato / redes (único lugar) -->
+          <div class="social-icons" aria-label="Links de contato e redes">
+            <!-- GitHub -->
+            <a class="icon-link" href="https://github.com/RyanNunesDev" target="_blank" rel="noreferrer" aria-label="GitHub">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-3.16 19.49c.5.09.68-.22.68-.48l-.01-1.69c-2.78.61-3.37-1.34-3.37-1.34-.45-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.61.07-.61 1 .07 1.53 1.03 1.53 1.03.89 1.53 2.34 1.09 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.56-1.11-4.56-4.95 0-1.09.39-1.98 1.03-2.68-.1-.25-.45-1.27.1-2.65 0 0 .84-.27 2.75 1.02A9.6 9.6 0 0 1 12 6.8c.85 0 1.7.11 2.5.33 1.9-1.29 2.74-1.02 2.74-1.02.55 1.38.2 2.4.1 2.65.64.7 1.03 1.59 1.03 2.68 0 3.85-2.34 4.7-4.58 4.95.36.31.68.92.68 1.86l-.01 2.75c0 .26.18.58.69.48A10 10 0 0 0 12 2z"/></svg>
+            </a>
+
+            <!-- LinkedIn -->
+            <a class="icon-link" href="https://www.linkedin.com/in/ryan-nunes-86953330b/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.95v5.66H9.34V9h3.42v1.56h.05c.48-.9 1.65-1.85 3.4-1.85 3.64 0 4.31 2.4 4.31 5.52v6.22zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg>
+            </a>
+
+            <!-- Instagram -->
+            <a class="icon-link" href="https://instagram.com/iryannunes" target="_blank" rel="noreferrer" aria-label="Instagram (@iryannunes)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 2h10a5 5 0 0 1 5 5v10a5 5 0 0 1-5 5H7a5 5 0 0 1-5-5V7a5 5 0 0 1 5-5zm10 2H7a3 3 0 0 0-3 3v10a3 3 0 0 0 3 3h10a3 3 0 0 0 3-3V7a3 3 0 0 0-3-3zm-5 3.5A4.5 4.5 0 1 1 7.5 12 4.5 4.5 0 0 1 12 7.5zm0 2A2.5 2.5 0 1 0 14.5 12 2.5 2.5 0 0 0 12 9.5zM17.75 6a.75.75 0 1 1-.75.75.75.75 0 0 1 .75-.75z"/></svg>
+            </a>
+
+            <!-- WhatsApp -->
+            <a class="icon-link" href="https://wa.me/5582993464321" target="_blank" rel="noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.52 3.48A11.92 11.92 0 0 0 12.01 0C5.4 0 .02 5.37.02 11.98c0 2.11.55 4.17 1.59 5.99L0 24l6.2-1.63a11.94 11.94 0 0 0 5.8 1.48h.01c6.61 0 11.99-5.37 11.99-11.98 0-3.2-1.25-6.21-3.48-8.39zM12.01 21.3h-.01a9.3 9.3 0 0 1-4.74-1.3l-.34-.2-3.68.97.98-3.59-.22-.37A9.26 9.26 0 0 1 2.7 11.98c0-5.12 4.18-9.29 9.31-9.29a9.25 9.25 0 0 1 6.58 2.73 9.22 9.22 0 0 1 2.72 6.56c0 5.12-4.18 9.32-9.3 9.32zm5.11-6.96c-.28-.14-1.65-.81-1.9-.9-.25-.09-.44-.14-.62.14-.18.28-.71.9-.87 1.08-.16.18-.32.2-.6.07-.28-.14-1.18-.43-2.24-1.38-.83-.74-1.39-1.65-1.55-1.93-.16-.28-.02-.43.12-.57.12-.12.28-.32.42-.48.14-.16.18-.28.28-.46.09-.18.05-.35-.02-.48-.07-.14-.62-1.5-.85-2.06-.22-.53-.44-.46-.62-.47l-.53-.01c-.18 0-.48.07-.73.35-.25.28-.96.94-.96 2.29 0 1.35.99 2.66 1.13 2.85.14.18 1.95 2.98 4.72 4.18.66.29 1.17.46 1.57.59.66.21 1.26.18 1.73.11.53-.08 1.65-.67 1.88-1.32.23-.65.23-1.21.16-1.32-.07-.11-.25-.18-.53-.32z"/></svg>
+            </a>
+
+            <!-- Email -->
+            <a class="icon-link" href="mailto:ryannuness.888@gmail.com" aria-label="Email">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+            </a>
+
+            <!-- Criativos (Drive) -->
+            <a class="icon-link" href="https://drive.google.com/drive/folders/11vyl5eeH0RR9XSptoPQHkafEHg6wfk3x?usp=sharing" target="_blank" rel="noreferrer" aria-label="Criativos (Google Drive)">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7.71 3.5 1.15 15.02A2 2 0 0 0 2.88 18h6.83l6.56-11.5L13.72 3.5H7.71zm6.58 0 2.55 4.5L23 18a2 2 0 0 1-1.73 3H9.71l2.55-4.5h8.99L14.29 3.5zM9.71 21 7.16 16.5 10.43 11h5.11L12.29 21H9.71z"/></svg>
+            </a>
+          </div>
+
+          <div class="mini">
+            <div class="mini-item">
+              <span class="mini-k">Foco</span>
+              <span class="mini-v">Front-end • Lógica • UI</span>
+            </div>
+            <div class="mini-item">
+              <span class="mini-k">Criativo</span>
+              <span class="mini-v">Design • Vídeo • Campanhas</span>
+            </div>
+            <div class="mini-item">
+              <span class="mini-k">Local</span>
+              <span class="mini-v">Maceió, AL</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-right">
+          <div class="card profile">
+            <div class="profile-top">
+              <div class="avatar">
+                <img src="./assets/Ryan.jpeg" alt="Ryan Nunes da Silva" />
+              </div>
+              <div class="profile-info">
+                <h3>Ryan Nunes da Silva</h3>
+                <p class="muted">Ciência da Computação • Criativo</p>
+              </div>
+            </div>
+
+            <div class="stats">
+              <div class="stat">
+                <strong>Dev</strong>
+                <span>Estudos + projetos</span>
+              </div>
+              <div class="stat">
+                <strong>Design</strong>
+                <span>Peças & identidade</span>
+              </div>
+              <div class="stat">
+                <strong>Vídeo</strong>
+                <span>Edição & motion</span>
+              </div>
+            </div>
+
+            <div class="codebox">
+              <div class="codebox-top">
+                <span class="c-dot red"></span>
+                <span class="c-dot yellow"></span>
+                <span class="c-dot green"></span>
+                <span class="codebox-title">ryan@portfolio</span>
+              </div>
+              <pre class="codebox-body"><code>
+$ whoami
+Ryan Nunes da Silva
+
+$ stack
+HTML • CSS • JS
+Java (OOP) • Kotlin (Android)
+UI • Design • Video editing
+              </code></pre>
+            </div>
+
+            <a class="btn full" href="#projects">🚀 Ver projetos</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="scroll-hint">
+        <span>Role</span>
+        <span class="arrow">↓</span>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="section"
+      data-kicker="Sobre"
+      data-title="Dev + Criativo"
+      data-sub="Programação em evolução + experiência prática em criação (design e vídeo)."
+    >
+      <div class="container">
+        <div class="section-head">
+          <h2>Sobre</h2>
+          <p class="muted">Um resumo objetivo do que eu faço hoje e para onde estou indo.</p>
+        </div>
+
+        <div class="grid two">
+          <div class="card">
+            <h3>Eu sou</h3>
+            <p class="muted">
+              Estudante de Ciência da Computação, construindo base sólida em programação,
+              lógica e boas práticas — e atuo profissionalmente com criação visual e audiovisual.
+            </p>
+
+            <div class="tags">
+              <span class="tag">Ciência da Computação</span>
+              <span class="tag">Programação</span>
+              <span class="tag">Design</span>
+              <span class="tag">Edição de Vídeo</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>O que eu entrego</h3>
+            <ul class="checklist">
+              <li>✅ Interfaces responsivas e bem apresentadas</li>
+              <li>✅ Projetos organizados (repo + readme)</li>
+              <li>✅ Peças criativas para campanhas</li>
+              <li>✅ Edição e conteúdos para redes</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="grid two" style="margin-top: 16px;">
+          <div class="card">
+            <h3>Experiência em Programação</h3>
+            <p class="muted">Projetos acadêmicos e pessoais com foco em lógica, POO e construção de soluções.</p>
+            <ul class="checklist">
+              <li>✅ Java (POO) — simulações e modelagem</li>
+              <li>✅ Kotlin (Android) — estrutura de projeto/estudos</li>
+              <li>✅ HTML/CSS/JS — portfólios e interfaces</li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <h3>Experiência em Design & Vídeo</h3>
+            <p class="muted">
+              Atuação como <b>Criativo</b>, criando peças, campanhas e materiais para comunicação.
+            </p>
+            <ul class="checklist">
+              <li>✅ Criação de materiais visuais</li>
+              <li>✅ Edição de vídeos e peças para redes</li>
+              <li>✅ Apoio em campanhas (criativos e mídia)</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills" class="section"
+      data-kicker="Skills"
+      data-title="Habilidades"
+      data-sub="Uma visão rápida do que eu uso no dia a dia (dev + criativo)."
+    >
+      <div class="container">
+        <div class="section-head">
+          <h2>Skills</h2>
+          <p class="muted">Separadas por área para ficar mais intuitivo.</p>
+        </div>
+
+        <div class="grid three">
+          <div class="card">
+            <h3>Dev (Web)</h3>
+            <p class="muted">Interface, responsividade e fundamentos.</p>
+            <div class="meter"><span style="width: 88%"></span></div>
+            <small class="muted">HTML • CSS • JavaScript</small>
+          </div>
+
+          <div class="card">
+            <h3>Dev (Back/POO)</h3>
+            <p class="muted">Modelagem, classes e organização de código.</p>
+            <div class="meter"><span style="width: 72%"></span></div>
+            <small class="muted">Java • Kotlin (Android)</small>
+          </div>
+
+          <div class="card">
+            <h3>Criativo</h3>
+            <p class="muted">Design e edição com foco em comunicação.</p>
+            <div class="meter"><span style="width: 85%"></span></div>
+            <small class="muted">Design • Vídeo • Criativos</small>
+          </div>
+        </div>
+
+        <div class="card" style="margin-top: 16px;">
+          <h3>Resumo rápido</h3>
+          <p class="muted">
+            Meu diferencial é unir o lado <b>técnico</b> (construir e organizar) com o lado <b>visual</b>
+            (apresentar e comunicar bem).
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CRIATIVOS -->
+    <section id="creatives" class="section"
+      data-kicker="Criativos"
+      data-title="Portfólio Criativo"
+      data-sub="Design, vídeos, thumbnails e campanhas — organizado em um só lugar."
+    >
+      <div class="container">
+        <div class="section-head row">
+          <div>
+            <h2>Criativos</h2>
+            <p class="muted">Acesse minha pasta com artes, vídeos e materiais.</p>
+          </div>
+
+          <a class="btn primary" href="https://drive.google.com/drive/folders/11vyl5eeH0RR9XSptoPQHkafEHg6wfk3x?usp=sharing" target="_blank" rel="noreferrer">
+            Abrir Google Drive
+          </a>
+        </div>
+
+        <div class="grid three">
+          <div class="card">
+            <h3>Design</h3>
+            <p class="muted">Identidade visual, posts, artes e peças para campanhas.</p>
+            <div class="tags">
+              <span class="tag">Social media</span>
+              <span class="tag">Branding</span>
+              <span class="tag">Artes</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Vídeo</h3>
+            <p class="muted">Edição, reels/shorts, cortes e conteúdo para redes.</p>
+            <div class="tags">
+              <span class="tag">Reels</span>
+              <span class="tag">Shorts</span>
+              <span class="tag">Motion</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Organização</h3>
+            <p class="muted">Tudo por categoria: fácil de ver e bem apresentado.</p>
+            <div class="tags">
+              <span class="tag">Pasta</span>
+              <span class="tag">Preview</span>
+              <span class="tag">Entrega</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS (scroll interno para não bugar o snap) -->
+    <section id="projects" class="section section-scroll"
+      data-kicker="Projetos"
+      data-title="Projetos do GitHub"
+      data-sub="Repos públicos + compartilhados (eventos) — com thumbs/LOGOS completas."
+    >
+      <div class="container scroll-area">
+        <div class="section-head row">
+          <div>
+            <h2>Projetos</h2>
+            <p class="muted">Puxado automaticamente do GitHub (inclui repos que você contribuiu).</p>
+          </div>
+
+          <div class="filters" id="projectFilters">
+            <button class="chip active" data-filter="all">Todos</button>
+            <button class="chip" data-filter="web">Web</button>
+            <button class="chip" data-filter="js">JavaScript</button>
+            <button class="chip" data-filter="java">Java</button>
+            <button class="chip" data-filter="kotlin">Kotlin</button>
+          </div>
+        </div>
+
+        <div class="grid three" id="projectGrid">
+          <article class="card project ghost-card" id="loadingCard">
+            <div class="thumb">
+              <div class="thumb-badge">GitHub</div>
+              <div class="thumb-icon">⏳</div>
+            </div>
+            <h3>Carregando projetos...</h3>
+            <p class="muted">Buscando repositórios públicos e compartilhados.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- END -->
+    <section id="end" class="section end-section"
+      data-kicker="Fim"
+      data-title="Obrigado por visitar"
+      data-sub="Você chegou ao final — snap chega aqui certinho."
+    >
+      <div class="container">
+        <div class="card end-card">
+          <h2 style="margin:0 0 8px;">Fim</h2>
+          <p class="muted" style="margin:0 0 14px;">
+            Se quiser falar comigo: os ícones do topo têm WhatsApp e Email 👆
+          </p>
+
+          <div class="end-actions">
+            <a class="btn primary" href="#home">Voltar ao topo ↑</a>
+            <a class="btn ghost" href="#projects">Ver projetos</a>
+          </div>
+
+          <div class="end-footer">
+            <span class="muted">© <span id="year"></span> Ryan Nunes da Silva</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
